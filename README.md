@@ -80,8 +80,8 @@ This feedback loop helps learners:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Manoj632004/Adaptive-quiz-using-blooms-taxonomy-and-Unsupervised-Learning.git
-cd Adaptive-quiz-using-blooms-taxonomy-and-Unsupervised-Learning
+git clone https://github.com/Manoj632004/Adaptive-quiz-using-blooms-taxonomy.git
+cd Adaptive-quiz-using-blooms-taxonomy
 ```
 ### 2. Create a Virtual Environment (Optional)
 ```bash
