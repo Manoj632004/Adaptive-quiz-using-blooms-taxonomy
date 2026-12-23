@@ -1,6 +1,7 @@
-# Adaptive-quiz-using-blooms-taxonomy
+# Bloomiz 
 
-## Overview
+**Adaptive quiz using bloom's taxonomy levels**
+
 This project implements an intelligent quiz system that personalizes question delivery based on both Bloom’s Taxonomy Levels (BTL) and the learner’s difficulty preferences. The system dynamically filters and recommends questions to approximate difficulty levels.
 By combining educational theory with machine learning, this project demonstrates a practical system for adaptive learning. It can be extended to real-world educational platforms to enhance engagement, fairness, and personalization in assessments.
 
