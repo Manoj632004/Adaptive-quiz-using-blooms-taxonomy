@@ -7,8 +7,8 @@
 </head>
 <body>
   <div class="container">
-    <h1 class="title">Computer Science Quiz</h1>
-    <p class="subtitle">Assess your performance using Bloom’s Taxonomy Levels (BTL)</p>
+    <h1 class="title">Bloomiz</h1>
+    <p class="subtitle"> Evaluate your Computer Science knowledge across Bloom’s Taxonomy levels (BTL) </p>
 
     {% with messages = get_flashed_messages(with_categories=true) %}
       {% if messages %}
@@ -21,9 +21,9 @@
     {% endwith %}
 
     <div class="button-group">
-      <button onclick="location.href='/contribute'">Contribute Question</button>
+      <button onclick="location.href='/contribute'">Bloom a Question</button>
       <button onclick="location.href='/start_quiz'">Take Quiz</button>
-      <button onclick="location.href='/set_preference'">Set Preferences for Quiz</button>
+      <button onclick="location.href='/set_preference'">Set Preferences</button>
     </div>
   </div>
 </body>
